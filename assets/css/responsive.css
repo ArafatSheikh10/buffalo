@@ -1,0 +1,707 @@
+/* XL Device :1200px. */
+
+@media screen and (max-width: 1620px) {
+
+}
+
+@media screen and (max-width: 1449px) {
+
+    .header__top__menu {
+        gap: 36px;
+    }
+
+    .header__main__wraper {
+        margin: 0;
+        margin-top: 0;
+    }
+
+    .header__logo a {
+        display: inline-block;
+        width: 180px;
+        margin-left: -30px;
+    }
+}
+
+
+/* LG Device :992px. */
+
+@media screen and (max-width: 1199px) {
+
+    .social__links a {
+        font-size: 18px;
+    }
+
+    .header__top__menu {
+        gap: 19px;
+    }
+
+    .header__top__menu a {
+        font-size: 17px;
+    }
+
+    .header__top__menu a img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .header__main__area .container {
+        max-width: 100%;
+        width: 100%;
+        padding: 0;
+    }
+
+    .header__main__wraper {
+        padding: 16px 0;
+        border-radius: 0;
+    }
+
+    .header__nav__menu {
+        gap: 0 30px;
+    }
+
+    .header__nav__menu a {
+        font-size: 18px;
+    }
+
+
+    .header__logo a {
+        display: inline-block;
+        width: 150px;
+        margin-left: -30px;
+    }
+
+    .hero__inner {
+        min-height: 930px;
+        padding-bottom: 224px;
+    }
+
+    .hero__box__heading h1 {
+        font-size: 65px;
+    }
+
+    .zoo__info__card {
+        height: 535px;
+    }
+
+    .zoo__info__heading h3 {
+        font-size: 28px;
+    }
+
+    .zoo__info__image {
+        height: 240px;
+    }
+
+    .zoo__info {
+        padding: 0 18px;
+    }
+
+    .zoo__info h5 {
+        font-size: 20px;
+    }
+
+    .welcome__area {
+        padding: 60px 0 80px;
+    }
+
+    .section__title h2 {
+        font-size: 50px;
+    }
+
+    .welcome__card__image {
+        height: 400px;
+    }
+
+    .welcome__card__content p {
+        font-size: 20px;
+    }
+
+    .welcome__card__content h2 {
+        font-size: 86px;
+    }
+
+    .welcome__card__content h3 {
+        font-size: 34px;
+    }
+
+    .attractions__area {
+        padding: 75px 0 100px;
+    }
+
+    .attractions__card__wraper {
+        margin-top: 45px;
+        row-gap: 30px;
+    }
+
+    .experiences__card__image {
+        width: 100px;
+        height: 145px;
+    }
+
+    .experiences__card p {
+        font-size: 30px;
+    }
+
+    .experiences__area {
+        padding: 65px 0 75px;
+    }
+
+    .attractions__card__wraper .col-lg-4 {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .attractions__card {
+        height: 465px;
+    }
+
+    .attractions__heading h3 {
+        font-size: 30px;
+    }
+
+    .attractions__image {
+        height: 236px;
+    }
+
+    .conservation__item {
+        height: 550px;
+    }
+
+    .conservation__content h2 {
+        font-size: 50px;
+    }
+
+    .conservation__content__list {
+        gap: 25px;
+    }
+
+    .conservation__content__list li {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .zoo__gallery__image {
+        height: 340px;
+    }
+
+    .zoo__gallery__area {
+        padding: 110px 0 120px;
+    }
+
+    .our__animals__card__content {
+        padding: 24px 80px 24px 56px;
+    }
+
+    .our__animals__area {
+        padding: 0 0 90px;
+    }
+
+    .event__heading h3 {
+        font-size: 30px;
+    }
+
+    .event__area {
+        padding-bottom: 80px;
+    }
+
+    .footer__area::before {
+        width: 58%;
+    }
+
+    .footer__right__block {
+        padding-left: 172px;
+    }
+
+    .footer__logo a {
+        width: 157px;
+    }
+
+}
+
+
+/* MD Device :768px. */
+
+@media screen and (max-width: 991px) {
+
+    .header__top__menu {
+        display: none !important;
+    }
+
+    .f__social__icon {
+        display: inline-flex;
+        margin-top: 0;
+        padding: 2px;
+    }
+
+    .social__links a {
+        width: 28px;
+        height: 28px;
+        background-color: #007AC3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 3px;
+        font-family: 'gillsans', sans-serif;
+        font-weight: 400;
+        color: #fff;
+        transition: all .3s ease-in-out;
+    }
+
+    .header__nav__menu {
+        gap: 7px 0 !important;
+        padding: 15px 0;
+        border-block: 1px solid #000;
+        margin-bottom: 20px;
+    }
+
+    .social__links a:hover {
+        background-color: #333;
+    }
+
+    .header__top__menu li a:hover span {
+        padding-right: 5px;
+    }
+
+    .header__top__menu li a:hover {
+        padding-right: 5px;
+        color: #4B7AC3;
+    }
+
+    .header__top__menu li a span {
+        transition: all .3s ease-in-out;
+    }
+
+    .header__logo a {
+        width: 120px;
+        margin-left: 0;
+    }
+
+    .section__title h2 {
+        font-size: 42px;
+    }
+
+    .hero__inner {
+        min-height: 710px;
+        padding-bottom: 185px;
+    }
+
+    .hero__box__heading h1 {
+        font-size: 54px;
+    }
+
+    .zoo__info__card {
+        height: 510px;
+    }
+
+    .zoo__info__image {
+        height: 220px;
+    }
+
+    .welcome__card__content p {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .welcome__card__image {
+        height: 385px;
+    }
+
+    .welcome__card__content h4 {
+        font-size: 30px;
+    }
+
+    .welcome__card__content h2 {
+        font-size: 80px;
+    }
+
+    .welcome__card__content h3 {
+        font-size: 28px;
+    }
+
+    .experiences__card__image {
+        width: 90px;
+        height: 130px;
+    }
+
+    .experiences__card p {
+        font-size: 26px;
+        line-height: 30px;
+    }
+
+    .experiences__area {
+        padding: 65px 0 65px;
+    }
+
+    .conservation__area__wraper {
+        display: grid;
+        grid-template-columns: 100%;
+    }
+
+    .conservation__item {
+        height: 470px;
+    }
+
+    .conservation__content {
+        padding-left: 0;
+        padding-top: 40px;
+    }
+
+    .conservation__carousel .owl-nav {
+        position: absolute;
+        bottom: -80px;
+        right: 0;
+    }
+
+    .conservation__content h2 {
+        font-size: 43px;
+    }
+
+    .conservation__content__list {
+        gap: 18px;
+    }
+
+    .conservation__content__list li {
+        font-size: 22px;
+        line-height: 23px;
+    }
+
+    .zoo__gallery__image {
+        height: 270px;
+    }
+   
+    .zoo__gallery__area {
+        padding: 80px 0 97px;
+    }
+
+    .our__animals__card__image {
+        height: 312px;
+    }
+
+    .our__animals__card__content {
+        padding: 24px 20px 24px 24px;
+    }
+
+    .event__card__wraper {
+        margin-top: 20px;
+    }
+
+
+
+
+
+
+
+
+
+
+    .footer__area::before {
+        width: 100%;
+    }
+
+    .footer__right__block {
+        padding-left: 0;
+        padding-top: 60px;
+    }
+
+    .newsletter__form {
+        max-width: 482px;
+    }
+
+    .social__links a span:last-child {
+        display: none;
+    }
+
+}
+
+
+/* SM Small Device :320px. */
+
+@media screen and (max-width: 767px) {
+
+    .hero__box__heading h1 {
+        text-align: center;
+    }
+
+    .zoo__info__card {
+        height: 535px;
+    }
+
+    .welcome__card__image {
+        height: 450px;
+    }
+
+    .attractions__card {
+        height: 433px;
+    }
+
+    .attractions__image {
+        height: 210px;
+    }
+
+    .primary__btn {
+        font-size: 18px;
+        padding: 10px 31px;
+    }
+
+    .our__animals__card__content h3 {
+        font-size: 20px;
+    }
+
+    .our__animals__area {
+        padding: 0 0 130px;
+    }
+
+    .our__animals__card__wraper .owl-nav {
+        position: absolute;
+        top: 110% !important;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .event__heading h3 {
+        font-size: 25px;
+    }
+
+
+
+
+    
+
+    .footer__area {
+        padding: 60px 0 35px;
+    }
+
+    .footer__newsletter.footer__widget {
+        padding-top: 40px;
+        margin-top: 40px;
+    }
+
+    .footer__social__icons a img {
+        width: 30px;
+        height: 30px;
+    }
+
+}
+
+
+/* SM Small Device :550px. */
+
+@media screen and (max-width: 575px) {
+
+    .header__top__area {
+        padding: 20px 0;
+    }
+
+    .header__main__wraper {
+        padding: 10px 0 12px 0;
+    }
+
+    .header__main__wraper {
+        margin: 0;
+    }
+
+    .header__logo a {
+        width: 110px;
+        height: 56px;
+    }
+
+    .hero__inner {
+        min-height: 503px;
+        padding-bottom: 185px;
+    }
+
+    .hero__box__heading {
+        padding: 30px 35px 30px 40px;
+    }
+
+    .hero__box__heading h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .zoo__info__card {
+        height: 480px;
+    }
+
+    .zoo__info__heading h3 {
+        font-size: 26px;
+    }
+
+    .zoo__info__image {
+        height: 200px;
+    }
+
+    .zoo__info h5 {
+        font-size: 18px;
+    }
+
+    .welcome__area {
+        padding: 48px 0 80px;
+        margin-top: 50px;
+    }
+
+    .section__title h2 {
+        font-size: 32px;
+    }
+
+    .welcome__area {
+        padding: 48px 0 70px;
+        margin-top: 50px;
+    }
+
+    .welcome__card__wraper {
+        margin-top: 32px;
+        row-gap: 20px;
+    }
+
+    .welcome__card__image {
+        height: 240px;
+    }
+    
+    .welcome__card__content h2 {
+        font-size: 68px;
+    }
+
+    .experiences__area {
+        padding: 58px 0 54px;
+    }
+
+    .experiences__card__waper {
+        margin-top: 45px;
+        padding: 0;
+    }
+
+    .experiences__card__image {
+        width: 80px;
+        height: 116px;
+    }
+
+    .experiences__card p {
+        font-size: 22px;
+        line-height: 27px;
+        padding: 0 20px;
+    }
+
+    .attractions__area {
+        padding: 60px 0 80px;
+    }
+
+    .attractions__card {
+        height: 423px;
+    }
+
+    .attractions__image {
+        height: 210px;
+    }
+
+    .conservation__item {
+        height: 290px;
+    }
+
+    .conservation__content {
+        padding-left: 0;
+        padding-top: 120px;
+    }
+
+    .conservation__carousel .owl-nav {
+        position: absolute;
+        bottom: -80px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .conservation__content h2 {
+        font-size: 38px;
+    }
+
+    .conservation__content__list {
+        margin-top: 22px;
+    }
+
+    .conservation__content__list li {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .zoo__gallery__wraper{
+        gap: 20px;
+    }
+
+    .zoo__gallery__wraper__1 {
+        grid-template-columns: 100%;
+    }
+
+    .zoo__gallery__wraper__2 {
+        grid-template-columns: 100%;
+        margin-top: 20px;
+    }
+
+    .zoo__gallery__area {
+        padding: 82px 0 76px;
+    }
+
+    .our__animals__area {
+        padding: 0 0 145px;
+    }
+
+    .our__animals__card__image {
+        height: 280px;
+    }
+
+    .our__animals__card__wraper .owl-nav {
+        position: absolute;
+        top: 110% !important;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+
+
+
+    .footer__logo a {
+        width: 110px;
+    }
+
+    .footer__contact__list {
+        gap: 20px;
+    }
+
+    .footer__contact__list a {
+        font-size: 16px;
+    }
+
+    .footer__social__icons {
+        margin-top: 50px;
+    }
+
+    .footer__widget h4 {
+        margin-bottom: 25px;
+        font-size: 16px;
+    }
+
+    .footer__widget h4::before {
+        width: 67px;
+    }
+
+    .footer__newsletter h4::before {
+        width: 198px;
+    }
+
+    .footer__widget ul {
+        gap: 10px 0;
+    }
+
+    .newsletter__form input {
+        font-size: 16px;
+        padding: 13px 16px;
+    }
+
+    .newsletter__form input::placeholder {
+        font-size: 16px;
+    }
+
+    .copyright__text p {
+        text-align: center;
+    }
+      
+
+}

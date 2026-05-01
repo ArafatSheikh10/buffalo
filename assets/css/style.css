@@ -1,0 +1,979 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a:focus {
+  outline: 0 solid
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 400;
+}
+
+body {
+  color: #000000;
+  font-weight: 400;
+  font-family: 'gillsans';
+  margin: 0;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+a:hover {
+  text-decoration: none
+}
+
+a,
+button,
+input,
+textarea {
+  outline: none !important;
+  transition: all .3s ease-in-out;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'gillsans';
+  src: url('../fonts/Gill Sans Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Medium */
+@font-face {
+  font-family: 'gillsans';
+  src: url('../fonts/Gill Sans Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Regular */
+@font-face {
+  font-family: 'gillsans';
+  src: url('../fonts/Gill Sans.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container{
+  max-width: 1300px;
+  width: 100%;
+  margin: auto;
+}
+
+.section__title h2{
+  font-size: 60px;
+  text-align: center;
+}
+
+.section__title h2 span{
+  color: #007AC3;
+}
+
+/* ----------------------------- HEADER AREA START ------------------------ */
+
+.header__area{
+  position: fixed;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 100%;
+  height: auto;
+  z-index: 99;
+}
+
+.header__top__area{
+  position: relative;
+  z-index: 1;
+  padding: 20px 0 52px;
+}
+
+.header__top__area::after{
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+.social__links{
+  margin: 0;
+  padding: 0;
+}
+
+.social__links a{
+  display: inline-flex;
+  gap: 5px;
+  font-size: 20px;
+  font-family: 'gillsans', sans-serif;
+  font-weight: 400;
+  color: #fff;
+}
+
+.f__social__icon{
+  max-width: 20px;
+  height: 20px;
+  margin-top: -2px;
+  flex-shrink: 0 !important;
+}
+
+.header__top__menu{
+  margin: 0;
+  padding: 0;
+  gap: 40px;
+}
+
+.header__top__menu a{
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 20px;
+  font-family: 'gillsans', sans-serif;
+  font-weight: 400;
+  color: #fff;
+}
+
+.header__top__menu a img{
+  width: 22px;
+  height: 22px;
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7480%) hue-rotate(64deg) brightness(100%) contrast(104%) !important;
+  margin-top: -3px;
+}
+
+.top__header__open{
+  font-size: 20px;
+  color: #000;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.main__header__open{
+  font-size: 20px;
+  color: #fff;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: #000;
+  float: right;
+}
+
+.header__main__wraper{
+  position: relative;
+  padding: 16px 48px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-top: -35px;
+  z-index: 1;
+}
+
+.header__logo a{
+  display: inline-block;
+  width: 202px;
+}
+
+.header__logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.header__nav__menu{
+  margin: 0;
+  padding: 0;
+  gap: 0 40px;
+}
+
+.header__nav__menu a{
+  display: inline-block;
+  font-size: 22px;
+  font-family: 'gillsans', sans-serif;
+  font-weight: 400;
+  color: #000000;
+  transition: .3s ease;
+}
+
+.header__nav__menu a:hover{
+  color: #007AC3;
+}
+
+.header__top__offcanvas .header__top__menu{
+  display: flex !important;
+}
+
+.header__top__offcanvas .header__top__menu a {
+  color: #000;
+  gap: 8px;
+}
+
+.header__top__offcanvas .header__top__menu a img{
+  filter: brightness(0) !important;
+}
+
+.header__top__offcanvas .header__logo a {
+  margin-left: -10px;
+}
+
+
+/* ----------------------------- HEADER AREA END ------------------------ */
+
+
+
+
+
+
+
+/* ----------------------------- HERO AREA START ------------------------ */
+
+.hero__area{
+  background-image: url(../img/hero-bg.png);
+  background-position: top-center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: end;
+}
+
+.hero__inner{
+  width: 100%;
+  min-height: 1080px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 224px;
+}
+
+.hero__box__heading{
+  padding: 30px 35px 30px 65px;
+  background-color: #00000073; 
+  background-blend-mode: multiply;
+  border-radius: 10px;
+}
+
+.hero__box__heading h1{
+  font-size: 80px;
+  color: #fff;
+}
+
+/* ----------------------------- HERO AREA START END ------------------------ */
+
+
+
+
+
+
+
+/* ----------------------------- ZOO INFO AREA START ------------------------ */
+
+.zoo__info__area{
+  margin-top: -140px;
+}
+
+.zoo__info__card{
+  height: 586px;
+  padding: 28px 10px;
+  background-color: #ffffffb6;
+  box-shadow: 0 4px 4px #ddd;
+  background-blend-mode: multiply;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border-radius: 20px;
+}
+
+.zoo__info__heading h3{
+  font-size: 36px;
+  text-align: center;
+}
+
+.zoo__info__image{
+  width: 100%;
+  height: 298px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.zoo__info__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all .3s ease-in-out;
+}
+
+.zoo__info__image:hover img{
+  transform: scale(1.06);
+}
+
+.zoo__info {
+  padding: 0 30px;
+}
+
+.zoo__info h5{
+  font-size: 22px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.zoo__info p{
+  font-size: 18px;
+  text-align: center;
+}
+
+/* ----------------------------- ZOO INFO AREA END ------------------------ */
+
+
+
+
+
+
+/* ----------------------------- WELCOME AREA START ------------------------ */
+
+.welcome__area{
+  padding: 80px 0 100px;
+  margin-top: 75px;
+  background-color: #F7FBFF;
+}
+
+.welcome__card__wraper{
+  margin-top: 52px;
+  row-gap: 35px;
+}
+
+.welcome__card__image{
+  width: 100%;
+  height: 460px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.welcome__card__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.card__hippopotamus__image{
+  height: 248px;
+}
+
+.welcome__card__content p{
+  font-size: 22px;
+  color: #000000;
+  text-align: center;
+}
+
+.welcome__card__content h4{
+  font-size: 33px;
+  color: #000;
+}
+
+.welcome__card__content h2 {
+  font-size: 100px;
+  line-height: 75px;
+  font-weight: 700;
+  color: #2EA443;
+  margin-left: -14px;
+}
+
+.welcome__card__content h2 sub{
+  font-size: 22px;
+  font-weight: 400;
+  color: #000;
+  margin-left: -20px;
+}
+
+.welcome__card__content h3{
+  font-size: 40px;
+  color: #000;
+}
+
+.welcome__card__content{
+  height: 100%;
+}
+
+/* ----------------------------- WELCOME AREA END ------------------------ */
+
+
+
+
+
+
+
+/* ----------------------------- EXPERIENCES AREA START ------------------------ */
+
+.experiences__area{
+  padding: 65px 0 95px;
+  background-color: #18435D;
+}
+
+.experiences__area .section__title h2{
+  color: #fff;
+}
+
+.experiences__card__waper{
+  margin-top: 65px;
+  padding: 0 65px;
+}
+
+.experiences__card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.experiences__card__image{
+  width: 125px;
+  height: 156px;
+}
+
+.experiences__card__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.experiences__card p{
+  font-size: 36px;
+  line-height: 40px;
+  color: #fff;
+  padding: 0 60px;
+  text-align: center;
+}
+
+/* ----------------------------- EXPERIENCES AREA END ------------------------ */
+
+
+
+
+
+
+/* ----------------------------- ATTRACTIONS AREA START ------------------------ */
+
+.attractions__area{
+  padding: 75px 0 128px;
+}
+
+.attractions__card__wraper{
+  margin-top: 45px;
+  row-gap: 40px;
+}
+
+.attractions__card__wraper .col-xl-4{
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.attractions__card{
+  width: 100%;
+  height: 495px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px 20px 40px 20px;
+  border: 4px solid #2EA443;
+  border-radius: 20px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  text-align: center;
+}
+
+.attractions__heading h3{
+  font-size: 36px;
+  text-align: center;
+}
+
+.attractions__image{
+  width: 100%;
+  height: 280px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 22px 0 38px;
+}
+
+.attractions__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all .3s ease-in-out;
+}
+
+.attractions__image:hover img{
+  transform: scale(1.06);
+}
+
+.primary__btn{
+  font-size: 20px;
+  color: #fff;
+  background-color: #007AC3;
+  padding: 13px 36px;
+  border-radius: 10px;
+  transition: all .3s ease-in-out;
+}
+
+.primary__btn:hover{
+  background-color: #000;
+  color: #fff;
+}
+
+/* ----------------------------- ATTRACTIONS AREA END ------------------------ */
+
+
+
+
+
+
+/* ----------------------------- CONSERVATION AREA START ------------------------ */
+
+.conservation__area__wraper{
+  display: grid;
+  grid-template-columns: 55% 45%;
+}
+
+.conservation__carousel{
+  position: relative;
+}
+
+.conservation__item{
+  width: 100%;
+  height: 628px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.conservation__item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.conservation__content{
+  padding-left: 50px;
+}
+
+.conservation__content h2{
+  font-size: 60px;
+}
+
+.conservation__content__list{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.conservation__content__list li{
+  font-size: 30px;
+  line-height: 35px;
+  color: #000;
+}
+
+
+.owl-nav.disabled{
+  display: flex;
+}
+
+.owl-nav{
+  position: absolute;
+  bottom: 0;
+  right: -180px;
+  width: 130px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 30px;
+  color: var(--white-color);
+  z-index: 10;
+}
+
+.owl-nav button{
+  width: 48px !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-color: #2EA443 !important;
+  border-radius: 3px;
+}
+
+.owl-nav button span{
+  font-size: 50px !important;
+  color: #ffffff !important;
+  margin-top: -10px;
+}
+
+
+
+
+/* ----------------------------- CONSERVATION AREA END ------------------------ */
+
+
+
+
+
+/* ----------------------------- ZOO GALLERY AREA START ------------------------ */
+
+.zoo__gallery__area{
+  padding: 110px 0 160px;
+}
+
+.zoo__gallery__wraper{
+  display: grid;
+}
+
+.zoo__gallery__wraper__1{
+  grid-template-columns: 48% 52%;
+}
+
+.zoo__gallery__wraper__2{
+  grid-template-columns: 34% 31% 34%;
+}
+
+.zoo__gallery__image{
+  width: 100%;
+  height: 370px;
+}
+
+.zoo__gallery__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ----------------------------- ZOO GALLERY AREA END ------------------------ */
+
+
+
+
+
+
+
+/* ----------------------------- OUR ANIMALS AREA START ------------------------ */
+
+.our__animals__area{
+  padding: 0 0 145px;
+}
+
+.our__animals__card__wraper{
+  margin-top: 45px;
+}
+
+.our__animals__card{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.our__animals__card__image{
+  width: 100%;
+  height: 388px;
+}
+
+.our__animals__card__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.our__animals__card__content{
+  width: 80%;
+  padding: 30px 80px 30px 56px;
+  background-color: #fff;
+  border: 1px solid #707070;
+  border-radius: 4px;
+  text-align: center;
+  margin-top: -40px;
+}
+
+.our__animals__card__wraper .owl-nav{
+  position: absolute;
+  top: -100px !important;
+  right: 0 !important;
+  align-items: start;
+}
+
+/* ----------------------------- OUR ANIMALS AREA END ------------------------ */
+
+
+
+
+
+
+/* ----------------------------- EVENT AREA START ------------------------ */
+
+.event__area{
+  padding-bottom: 120px;
+}
+
+.event__card__wraper{
+  margin-top: 55px;
+}
+
+.event__card{
+  width: 100%;
+  height: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px 20px 40px 20px;
+  border: 4px solid #2EA443;
+  border-radius: 20px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  text-align: center;
+}
+
+.event__heading h3{
+  font-size: 36px;
+  text-align: center;
+}
+
+.event__image{
+  width: 100%;
+  height: 202px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 22px 0 38px;
+}
+
+.event__image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all .3s ease-in-out;
+}
+
+.attractions__image:hover img{
+  transform: scale(1.06);
+}
+
+
+
+/* ----------------------------- EVENT AREA END ------------------------ */
+
+
+
+
+/* ----------------------------- FOOTER AREA START ------------------------ */
+
+.footer__area {
+  background-color: #007AC3;
+  padding: 80px 0 35px;
+  z-index: 1;
+}
+
+.footer__area::before {
+  position: absolute;
+  content: '';
+  right: 0;
+  height: 100%;
+  width: 61%;
+  background-color: #000000;
+  top: 0;
+  z-index: -1;
+}
+
+.footer__logo a{
+  display: inline-block;
+  width: 202px;
+  margin-bottom: 38px;
+  margin-left: 15px;
+}
+
+.footer__logo img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.footer__contact__list{
+  margin: 0;
+  padding: 0;
+  gap: 28px;
+}
+
+.footer__contact__list a{
+  display: inline-flex;
+  gap: 5px;
+  font-size: 18px;
+  line-height: 20px;
+  font-family: 'gillsans', sans-serif;
+  font-weight: 400;
+  color: #fff;
+}
+
+.footer__contact__list a svg{
+  width: 18px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.footer__social__icons {
+  margin-top: 75px;
+  gap: 20px;
+}
+
+.footer__social__icons a img{
+  width: 42px;
+  height: 42px;
+}
+
+.footer__social__icons a:hover {
+  transform: scale(1.04);
+}
+
+.footer__right__block {
+  padding-left: 95px;
+}
+
+.footer__widget h4 {
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.footer__widget h4::before {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  width: 90px;
+  height: 5px;
+  background-color: #FC6228;
+  bottom: 0;
+  left: 0;
+}
+
+.footer__widget ul{
+  display: flex;
+  flex-direction: column;
+  gap: 26px 0;
+}
+
+.footer__widget ul li a {
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.footer__widget ul li {
+  line-height: 30px;
+}
+
+.footer__widget ul li a:hover {
+  color: #007AC3;
+}
+
+.footer__newsletter.footer__widget {
+  padding-top: 60px;
+  margin-top: 60px;
+  border-top: 1px solid #797979;
+}
+
+.footer__newsletter h4 {
+  font-size: 18px;
+  line-height: 22px;
+  color: #FFFFFF;
+  margin-bottom: 50px;
+}
+
+.footer__newsletter h4::before {
+  width: 226px;
+}
+
+.newsletter__form {
+  max-width: 665px;
+  position: relative;
+}
+
+.newsletter__form input {
+  background: transparent;
+  border: 0;
+  width: 100%;
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+  border: 1px solid #FFF4F0;
+  padding: 20px 22px;
+}
+
+.newsletter__form input::placeholder {
+  opacity: 1;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+.newsletter__form {
+  margin-bottom: 22px;
+}
+
+.copyright__text p {
+  color: #fff;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.send__btn{
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.send__btn img {
+  height: 26px;
+}
+
+/* ------------------------------ FOOTER AREA END ------------------------ */
